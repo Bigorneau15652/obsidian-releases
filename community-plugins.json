@@ -79455,5 +79455,12 @@
     "author": "HardHackerLabs",
     "description": "Sync podcast summaries, transcripts, mindmaps, and clips from Podwise into your vault. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "hardhackerlabs/obsidian-podwise-plugin"
+  },
+  {
+    "id": "sketchnote",
+    "name": "Sketchnote",
+    "author": "Bigorneau",
+    "description": "Draw sketchnotes: one page that mixes hand-drawn pictures and handwritten text.",
+    "repo": "Bigorneau15652/sketchnote-obsidian"
   }
 ]
