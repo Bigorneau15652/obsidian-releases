@@ -85398,5 +85398,12 @@
     "author": "Skylar Tylor",
     "description": "Find Southeast University notices, explore campus policies and manage tasks with optional DeepSeek assistance. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "pieceofcorn/seu-pulse"
+  },
+  {
+    "id": "search-plus",
+    "name": "Search Plus",
+    "author": "Holweck",
+    "description": "Search your vault by title, tag, bookmark, folder, date, property and links, and inside PDF, Word and Excel files, with a visual criteria builder.",
+    "repo": "Bigorneau15652/search-plus"
   }
 ]
